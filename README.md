@@ -38,7 +38,7 @@ No `pip install` or virtual environment required. Uses Python 3.8+ standard libr
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/你的用户名/chaishubiji-mcp.git
+git clone https://github.com/chaishubiji/chaishubiji-mcp.git
 ```
 
 ### 2. Add to Claude Desktop / Cursor / Cherry Studio / Antigravity
